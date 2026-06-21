@@ -45,7 +45,7 @@
 ### Connect with me
 <a href="https://www.linkedin.com/in/mihir-mainkar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" height='' width=''/></a> &nbsp;
 <a href="mailto:mainkar.mihir@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"  height='' width=''/></a> &nbsp;
-<a href="https://bio.site/mihir.m" target="_blank"><img src="https://img.shields.io/badge/Website%20-%230A0A0A.svg?logo=devbox&logoColor=white&color=gray"  height='' width=''></a>
+<a href="https://miraixr.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Website%20-%230A0A0A.svg?logo=devbox&logoColor=white&color=gray"  height='' width=''></a>
 
 ---
 
