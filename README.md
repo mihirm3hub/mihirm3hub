@@ -4,26 +4,17 @@
 
 ## 💫 About Me:
 
-🎓 **Background**  
-MSc Advanced Computer Science, University of Exeter | Software Engineer | Former Technical Lead | 50+ freelance projects delivered.
-
 🔭 **Currently working on**  
 Computer vision, spatial computing, agentic AI, real-time inference pipelines, and intelligent interactive experiences.
 
 💼 **Open to opportunities in**  
 Computer Vision, Applied AI/ML, Spatial Computing, XR Development, Simulation, and Software Engineering.
 
-🤝 **Looking to collaborate on**  
-Applied AI, 3D reconstruction, immersive technologies, synthetic data generation, and intelligent systems that solve real-world problems.
-
 🚀 **What I bring**  
 Hands-on experience delivering production-grade applications, optimising real-time ML inference, creating immersive XR experiences, and building scalable software pipelines.
 
 🌱 **Currently exploring**  
 Vision-Language-Action models, embodied perception, autonomous agents, synthetic data pipelines, and simulation environments.
-
-💬 **Ask me about**  
-Computer Vision, SLAM, Open3D, ONNX, WebGL, Three.js, PlayCanvas, Unity, Python, and agentic AI.
 
 🏆 **Highlights**  
 - 4 Award-winning XR campaigns delivered. 
