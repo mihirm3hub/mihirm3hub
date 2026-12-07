@@ -1,7 +1,37 @@
 ![I am Mihir M. Mainkar](bgroup.gif)
 
+
+
 ## 💫 About Me:
-🔭 I’m currently working on<br>Agentic AI systems, embodied perception, and autonomous decision-making pipelines — spanning computer vision, SLAM, multimodal reasoning, and real-world deployment.<br><br>🤝 I’m looking to collaborate on<br>Agentic AI, robotics, embodied intelligence, spatial computing, and applied ML projects where research meets production.<br><br>🧠 I’m looking for help with<br>Scaling agentic systems, Vision-Language-Action models, evaluation of autonomous agents, and pushing ideas from prototype to robust products.<br><br>🌱 I’m currently learning<br>Advanced agent architectures, VLM/VLA systems, reinforcement-learning-style decision loops, and large-scale AI system evaluation.<br><br>💬 Ask me about<br>Computer vision, SLAM, 3D reconstruction, agentic AI pipelines, ONNX deployment, real-time inference, and building AI systems that actually ship.<br><br>⚡ Fun fact<br>I enjoy breaking “research-only” ideas by deploying them in the real world — latency, noise, and edge cases included.
+
+🎓 **Background**  
+MSc Advanced Computer Science, University of Exeter | Software Engineer | Former Technical Lead | 50+ freelance projects delivered.
+
+🔭 **Currently working on**  
+Computer vision, spatial computing, agentic AI, real-time inference pipelines, and intelligent interactive experiences.
+
+💼 **Open to opportunities in**  
+Computer Vision, Applied AI/ML, Spatial Computing, XR Development, Simulation, and Software Engineering.
+
+🤝 **Looking to collaborate on**  
+Applied AI, 3D reconstruction, immersive technologies, synthetic data generation, and intelligent systems that solve real-world problems.
+
+🚀 **What I bring**  
+Hands-on experience delivering production-grade applications, optimising real-time ML inference, creating immersive XR experiences, and building scalable software pipelines.
+
+🌱 **Currently exploring**  
+Vision-Language-Action models, embodied perception, autonomous agents, synthetic data pipelines, and simulation environments.
+
+💬 **Ask me about**  
+Computer Vision, SLAM, Open3D, ONNX, WebGL, Three.js, PlayCanvas, Unity, Python, and agentic AI.
+
+🏆 **Highlights**  
+- 4 Award-winning XR campaigns delivered. 
+- Commercial projects for global brands (Novo Nordisk, YouTube, Nestle, Pepsi, Britannia).
+- MSc research in autonomous 3D reconstruction.
+
+⚡ **Engineering philosophy**  
+Build beyond the prototype. Optimise for the real world.
 
 ---
 ### Tech Stack
@@ -22,12 +52,13 @@
       <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white"/>
       <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white"/>
       <img src="https://img.shields.io/badge/opencv-%23white.svg?style=plastic&logo=opencv&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black"/>
+      <!-- <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black"/> -->
     </td>
     <td>
       <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white"/>
       <img src="https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white"/>
+      <!-- <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=aws&logoColor=white"/> -->
+      <img src="https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?style=plastic&logo=aws&logoColor=white"/>
     </td>
   </tr>
 </table>
@@ -36,16 +67,17 @@
 ### GitHub Stats
 <p align="center">
 <a href="https://github.com/mihirm3hub">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=mihirm3hub&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=mihirm3hub&layout=compact&langs_count=7&theme=algolia"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=mihirm3hub&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mihirm3hub&layout=compact&langs_count=7&theme=algolia"/>
 </a>
 </p>
 
 ---
 ### Connect with me
-<a href="https://www.linkedin.com/in/mihir-mainkar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" height='' width=''/></a> &nbsp;
+<a href="https://www.linkedin.com/in/mihir-mainkar/"><img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" height='' width=''/></a> &nbsp;
 <a href="mailto:mainkar.mihir@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"  height='' width=''/></a> &nbsp;
-<a href="https://miraixr.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Website%20-%230A0A0A.svg?logo=devbox&logoColor=white&color=gray"  height='' width=''></a>
+<a href="https://miraixr.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Website%20-%230A0A0A.svg?logo=link&logoColor=white&color=gray"  height='' width=''></a>
+<!-- <a href="https://miraixr.netlify.app/" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/b59.link-09C269?logo=link&logoColor=white&color=gray"  height='' width=''></a> -->
 
 ---
 
